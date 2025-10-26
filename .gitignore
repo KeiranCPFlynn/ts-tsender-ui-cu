@@ -1,0 +1,39 @@
+# === Node / Package Manager ===
+node_modules/
+pnpm-debug.log*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# === Build Output ===
+.next/
+out/
+dist/
+
+# === Environment Files ===
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# === Playwright / Synpress ===
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+playwright/.auth/
+.cache-synpress/
+
+# === OS / Editor Junk ===
+.DS_Store
+Thumbs.db
+*.log
+
+# === Local Blockchain / Temporary State ===
+tsender-deployed.json
+
+# === Misc ===
+.idea/
+.vscode/
+*.swp
